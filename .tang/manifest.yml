@@ -4,7 +4,7 @@ name: tang
 packs:
   - shell
 feature_map: docs/FEATURE_MAP.md
-slashbay:
+inferge:
   ready: false
   allowlist_hint: DataKnifeAI/tang
 skills:
