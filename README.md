@@ -13,9 +13,10 @@ Runtime-agnostic (Cursor / Hermes / custom). Inspired by verify-first software f
 | Sibling | Role vs Tang |
 |---------|----------------|
 | **Tang** | Foundations: lint/verify contracts, agent skills/playbooks, bootstrap into the fleet |
-| [slashbay](https://github.com/DataKnifeAI/slashbay) | Intake + job queue (expects repos with a verify story) |
-| [helmrail](https://github.com/DataKnifeAI/helmrail) | Fleet deploy + direct (command) |
-| [fleetshade](https://github.com/DataKnifeAI/fleetshade) | Observe-only status board |
+| [inferge](https://github.com/DataKnifeAI/inferge) | RSI plane — intake, board, warm workers (expects a verify story) |
+| [billet](https://github.com/DataKnifeAI/billet) | Local inference stock (Hermes + vLLM) |
+| [bolster](https://github.com/DataKnifeAI/bolster) | Fasten agents into the cluster (deploy + direct) |
+| [hamon](https://github.com/DataKnifeAI/hamon) | Observe the temper line — status only |
 | [agent-skills](https://github.com/DataKnifeAI/agent-skills) / [agent-hub](https://github.com/DataKnifeAI/agent-hub) | Shared CLI skills + install catalog |
 
 ```
@@ -25,13 +26,13 @@ tang init / adopt
   .tang/manifest.yml + make verify + skills
         │
         ▼
-  slashbay allowlist → warm dkai-agent → make verify before done
+  inferge allowlist → warm dkai-agent → make verify before done
 ```
 
 ## What “hooked into Tang” means
 
 - `make verify` — single gate agents must pass
-- `.tang/manifest.yml` — packs, feature-map path, slashbay readiness
+- `.tang/manifest.yml` — packs, feature-map path, inferge readiness
 - Project skills under `.cursor/skills/` (Tang factory skills)
 - `.cursor/rules/tang.mdc` — verify-first, lint over prose
 
@@ -60,7 +61,7 @@ Install factory skills into a project:
 | `tang-harden` | Turn a recurring agent mistake into a lint/CI check |
 | `tang-feature-map` | Maintain a machine-readable feature map |
 | `tang-babysit` | Drive MR/PR to green (`gh` / `glab`) |
-| `tang-new-project` | `tang init` + slashbay + catalog listing |
+| `tang-new-project` | `tang init` + inferge + catalog listing |
 
 ## Language packs
 
@@ -79,7 +80,7 @@ When an agent needs correction, **add a check to the pack** — not a comment.
 ## Docs
 
 - [Adopt an existing repo](docs/ADOPT.md)
-- [Hook into Slashbay](docs/SLASHBAY.md)
+- [Hook into Inferge](docs/INFERGE.md)
 - [Catalog touchpoints](docs/CATALOG.md)
 - [Architecture](docs/ARCHITECTURE.md)
 

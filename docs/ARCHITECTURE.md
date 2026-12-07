@@ -17,12 +17,12 @@ Tang is foundations, not a dispatcher.
                             │ allowlist + verify contract
                             ▼
 ┌──────────────┐    ┌──────────────┐    ┌──────────────┐
-│   slashbay   │───▶│ warm workers │───▶│  helmrail    │
+│   inferge   │───▶│ warm workers │───▶│  bolster    │
 │   (intake)   │    │  dkai-agent  │    │  (command)   │
 └──────────────┘    └──────────────┘    └──────────────┘
                             │
                             ▼
-                     fleetshade (observe)
+                     hamon (observe)
 ```
 
 ## Principles

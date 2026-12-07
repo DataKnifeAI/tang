@@ -19,7 +19,7 @@ tang adopt /path/to/repo
 4. Installs Tang skills into `.cursor/skills/`
 5. Installs `.cursor/rules/tang.mdc`
 6. Seeds `docs/FEATURE_MAP.md` if missing
-7. Prints the Slashbay allowlist line to add
+7. Prints the Inferge allowlist line to add
 
 Then:
 
@@ -32,12 +32,12 @@ Then:
 | Repo | Likely pack |
 |------|-------------|
 | pulseblade | rust |
-| helmrail | rust |
-| slashbay | python |
+| bolster | rust |
+| inferge | python |
 | high-command-api / high-command-mcp | python |
 | high-command-ui | node |
 | *-operator, *-mcp (Go) | go |
-| coldberth, gitops-* | shell |
-| dockfire, fleetshade, agent-hub | node or shell |
+| billet, gitops-* | shell |
+| dockfire, hamon, agent-hub | node or shell |
 
 Adopt one repo, prove `make verify` + an agent PR, then roll out.

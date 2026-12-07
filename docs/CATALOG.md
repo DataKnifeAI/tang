@@ -7,7 +7,7 @@ After Tang is published to GitHub under DataKnifeAI:
 Open a PR on [DataKnifeAI/agent-hub](https://github.com/DataKnifeAI/agent-hub) adding a catalog entry in `catalog.js` under **Agents**:
 
 - name: `tang`
-- description: structural spine — verify packs, factory skills, bootstrap into slashbay
+- description: structural spine — verify packs, factory skills, bootstrap into inferge
 - install: clone + `./bin/tang adopt` / skills from `plugin/skills`
 - homepage: repo URL
 
